@@ -1,4 +1,4 @@
-```md
+
 # Caderno Temático: História, Geografia e Modernização de Goiás
 
 ## Contexto e Objetivos
@@ -72,4 +72,3 @@ Para continuar estudando ou aprofundar os tópicos no futuro, utilize os seguint
 2. *"Como o avanço da fronteira agrícola (incluindo o uso de tecnologias e agrotóxicos) impactou a sustentabilidade hídrica do Cerrado nas últimas décadas?"*
 3. *"Faça um quadro comparativo entre os objetivos políticos de Pedro Ludovico Teixeira ao construir Goiânia e os objetivos de Getúlio Vargas com a Marcha para o Oeste."*
 4. *"Explique detalhadamente, com base no texto, como as raízes da vegetação do Cerrado garantem a vazão dos principais rios brasileiros durante a estação da seca."*
-```

@@ -3,6 +3,7 @@
 
 ## Contexto e Objetivos
 O assunto de interesse escolhido para este caderno temático é a **"História e Geografia de Goiás"**, com foco especial na intersecção entre as características naturais do bioma Cerrado, o processo de ocupação do Centro-Oeste brasileiro (Marcha para o Oeste) e a modernização do estado simbolizada pela transferência e construção da nova capital, Goiânia. 
+Link para o notebook: https://notebooklm.google.com/notebook/170721da-15e3-4c3c-ac33-6cb1443aa3c5
 
 **Objetivos de Estudo:**
 1. Compreender as características físicas, climáticas e hídricas do bioma Cerrado e sua relevância nacional.
